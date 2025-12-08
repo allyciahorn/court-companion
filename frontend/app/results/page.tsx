@@ -79,7 +79,7 @@ export default function ResultsPage() {
   const [exportingCalendar, setExportingCalendar] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  // Load cases from sessionStorage
+  // Load cases 
   useEffect(() => {
     if (typeof window === "undefined") return;
 
@@ -228,7 +228,7 @@ export default function ResultsPage() {
               Your document summary
             </h1>
             <p className="mt-1 text-sm text-slate-700">
-              Here&apos;s an overview of the court paper you
+              Here&apos;s a plain-language overview of the court paper you
               uploaded. Think of this as a helpful guide — not official
               instructions from the court.
             </p>
@@ -331,7 +331,7 @@ export default function ResultsPage() {
         )}
       </section>
 
-      {/* CHECKLIST + CALENDAR (stacked under results) */}
+      {/* CHECKLIST + CALENDAR  */}
       <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm space-y-4">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
           <div>
@@ -347,7 +347,7 @@ export default function ResultsPage() {
               you exactly what to do.
             </p>
           </div>
-
+        <div className="max-w-xs text-right text-[10px] text-slate-600 space-y-1">
           <button
             type="button"
             onClick={handleExportCalendar}
@@ -356,9 +356,15 @@ export default function ResultsPage() {
             }
             className="mt-2 inline-flex items-center justify-center rounded-md border border-emerald-800 px-3 py-1.5 text-xs font-medium text-emerald-800 hover:bg-emerald-50 disabled:border-slate-300 disabled:text-slate-500 disabled:hover:bg-transparent sm:mt-0"
           >
-            {exportingCalendar ? "Preparing calendar…" : "Download .ics file"}
+            {exportingCalendar ? "Preparing calendar…" : "Download Calendar (.ics)"}
           </button>
+          <p>
+                  This creates a calendar file you can add to your phone or
+                  Google/Outlook calendar, with the key dates and checklist
+                  tasks from this page.
+          </p>
         </div>
+      </div>
 
         {error && (
           <div className="rounded-md border border-red-100 bg-red-50 px-3 py-2 text-xs text-red-700">
@@ -421,7 +427,7 @@ export default function ResultsPage() {
         )}
 
         <p className="mt-3 text-[11px] text-slate-500">
-          Civic Copilot is experimental and may miss important details. Use this
+          Civic Copilot is not always accurate and may miss important details. Use this
           page as a support tool, and if you can, share your documents with a
           lawyer or legal aid clinic for more specific advice.
         </p>
@@ -429,6 +435,3 @@ export default function ResultsPage() {
     </div>
   );
 }
-
-
-

@@ -80,7 +80,7 @@ export default function DashboardPage() {
       setCases(parsed);
       setHasAnyCases(true);
     } catch (e) {
-      console.error("Error reading cases from sessionStorage", e);
+      console.error("Error reading cases", e);
       setCases([]);
       setHasAnyCases(false);
     }
@@ -96,13 +96,13 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-8">
-      {/* Uploaded documents section – appears at the top when present */}
+      {/* Uploaded documents */}
       {hasAnyCases && cases.length > 0 && (
         <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <h2 className="text-base font-semibold text-emerald-900">
-                Uploaded documents in this session
+                Uploaded documents
               </h2>
               <p className="mt-1 text-sm text-slate-700">
                 These documents are only kept while this browser tab is open.
@@ -163,12 +163,12 @@ export default function DashboardPage() {
         {/* Left: overview / trust language */}
         <div className="rounded-xl border border-emerald-900/10 bg-white p-6 shadow-sm">
           <h1 className="text-2xl font-semibold tracking-tight text-emerald-900">
-            Get help reading and responding to your civil court papers
+            Get help reading and responding to your civil court documents
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-slate-700">
             Civic Copilot is a self-help tool for people facing civil legal
             problems. It can read a court document, highlight important dates,
-            and suggest a plain-language checklist to help you stay organized.
+            suggest a checklist to help you stay organized, and draft basic court documents.
             You stay in control of what to file and when.
           </p>
 
@@ -181,6 +181,7 @@ export default function DashboardPage() {
                 <li>Summarize court papers in plain language.</li>
                 <li>Pull out dates that may matter for deadlines.</li>
                 <li>Suggest a simple checklist of next steps.</li>
+                <li>Draft basic court documents.</li>
               </ul>
             </div>
             <div className="rounded-lg bg-slate-50 px-4 py-3 border border-slate-200">
@@ -235,7 +236,7 @@ export default function DashboardPage() {
             </Link>
 
             <Link
-              href="/draft/answer"
+              href="/draft"
               className="flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm hover:border-slate-300"
             >
               <span className="mt-0.5 h-6 w-6 flex-shrink-0 rounded-full bg-slate-800 text-xs font-semibold text-white flex items-center justify-center">
@@ -243,7 +244,7 @@ export default function DashboardPage() {
               </span>
               <div>
                 <p className="font-medium text-slate-900">
-                  Draft a simple “Answer”
+                  Draft a court document
                 </p>
                 <p className="text-xs text-slate-700 mt-0.5">
                   Use a guided form to draft a basic response you can review,

@@ -136,7 +136,7 @@ def _call_llm_for_analysis(text: str) -> dict:
   Raises an exception if the call or JSON parsing fails.
   """
   completion = client.chat.completions.create(
-      model="gpt-4.1-mini",  # change model if you prefer
+      model="gpt-4.1-mini", 
       response_format={"type": "json_object"},
       messages=[
           {"role": "system", "content": SYSTEM_PROMPT},
@@ -196,12 +196,10 @@ def _coerce_tasks(raw_tasks) -> List[Task]:
       description = str(t.get("description", "")).strip()
       if not description:
           continue
-      # These can be null in JSON, so we preserve that as None in Python
       due_date = t.get("due_date")
       source_date = t.get("source_date")
       notes = t.get("notes")
 
-      # Normalize empty strings to None
       due_date = due_date or None
       source_date = source_date or None
       notes = notes or None
