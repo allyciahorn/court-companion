@@ -8,7 +8,7 @@ from .models import AnalysisRequest, AnalysisResult, KeyDate, Task
 client = OpenAI()
 
 SYSTEM_PROMPT = """
-You are Civic Copilot, a civil-legal information assistant for people
+You are Court Companion, a civil-legal information assistant for people
 representing themselves in state civil courts (for example, Ohio courts).
 
 Your job is to read ONE court document and produce:
@@ -247,7 +247,7 @@ def analyze_document(payload: AnalysisRequest) -> AnalysisResult:
       tasks=tasks,
       notes=notes
       or (
-          "This analysis was generated automatically by Civic Copilot. "
+          "This analysis was generated automatically by Court Companion. "
           "It is not legal advice. Always confirm deadlines and requirements "
           "with the court or a legal aid lawyer."
       ),

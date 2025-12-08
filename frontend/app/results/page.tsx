@@ -180,7 +180,7 @@ export default function ResultsPage() {
           </p>
           <p className="mt-2">
             It looks like there aren&apos;t any uploaded court documents
-            available right now. Civic Copilot only keeps documents while this
+            available right now. Court Companion only keeps documents while this
             browser tab is open.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
@@ -427,7 +427,7 @@ export default function ResultsPage() {
         )}
 
         <p className="mt-3 text-[11px] text-slate-500">
-          Civic Copilot is not always accurate and may miss important details. Use this
+          Court Companion is not always accurate and may miss important details. Use this
           page as a support tool, and if you can, share your documents with a
           lawyer or legal aid clinic for more specific advice.
         </p>

@@ -612,7 +612,7 @@ export default function AnswerDraftPage() {
       </section>
 
       <p className="text-[11px] text-slate-500">
-        Civic Copilot is a general information tool and may not always be
+        Court Companion is a general information tool and may not always be
         accurate or complete. If you can, share your draft with a lawyer or
         legal aid clinic before filing.
       </p>

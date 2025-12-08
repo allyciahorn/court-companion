@@ -3,9 +3,9 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Civic Copilot",
+  title: "Court Companion",
   description:
-    "Civic Copilot helps people understand court papers and prepare plain-language responses. This tool is general information only, not legal advice.",
+    "Court Companion helps people understand court papers and prepare plain-language responses. This tool is general information only, not legal advice.",
 };
 
 const navItems = [
@@ -34,10 +34,10 @@ export default function RootLayout({
                 </div>
                 <div>
                   <div className="text-sm font-semibold tracking-wide uppercase">
-                    Civic Copilot
+                    Court Companion
                   </div>
                   <p className="text-xs text-emerald-100/80">
-                    A community-built tool to help people navigate the civil court process.
+                    A community-built tool to help you understand and stay on track with civil court papers.
                   </p>
                 </div>
               </div>
@@ -60,7 +60,7 @@ export default function RootLayout({
           <div className="border-b border-emerald-900/10 bg-emerald-50">
             <div className="mx-auto max-w-6xl px-4 py-2 text-xs text-emerald-900/80 lg:px-6">
               <span className="font-semibold">Important:</span>{" "}
-              Civic Copilot is a self-help tool for general information only. It
+              Court Companion is a self-help tool for general information only. It
               is <span className="font-semibold">not</span> legal advice and does
               not replace a lawyer. Always check your local court rules.
             </div>
@@ -76,7 +76,7 @@ export default function RootLayout({
           {/* Footer */}
           <footer className="border-t border-slate-200 bg-white">
             <div className="mx-auto max-w-6xl px-4 py-4 text-xs text-slate-500 lg:px-6">
-              © {new Date().getFullYear()} Civic Copilot. This project is not
+              © {new Date().getFullYear()} Court Companion. This project is not
               affiliated with the courts. If you can, consider
               contacting an attorney for advice specific to your
               situation.

@@ -52,7 +52,7 @@ export default function DraftDocumentPage() {
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-slate-700">
           Use this page to start a draft of a court document, such as an Answer
-          to a Complaint. You&apos;ll answer a few questions, and Civic Copilot
+          to a Complaint. You&apos;ll answer a few questions, and Court Companion
           will generate a DOCX file you can download, review, and edit before
           filing.
         </p>
@@ -101,7 +101,7 @@ export default function DraftDocumentPage() {
 
           <div className="flex items-center justify-between pt-2">
             <p className="text-[11px] text-slate-500 max-w-md">
-              Drafts are created as DOCX files on your device. Civic Copilot
+              Drafts are created as DOCX files on your device. Court Companion
               does not file anything with the court or submit documents on your
               behalf.
             </p>

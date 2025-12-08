@@ -64,7 +64,7 @@ def _parse_date_for_ics(date_str: str | None) -> str | None:
 # ---------- FastAPI app setup ----------
 
 app = FastAPI(
-    title="Civic Copilot API",
+    title="Court Companion API",
     version="0.1.0",
 )
 
@@ -197,7 +197,7 @@ async def generate_calendar(tasks: List[Task]):
 
     ics_content = "BEGIN:VCALENDAR\n"
     ics_content += "VERSION:2.0\n"
-    ics_content += "PRODID:-//Civic Copilot//Checklist Calendar//EN\n"
+    ics_content += "PRODID:-//Court Companion//Checklist Calendar//EN\n"
     ics_content += "\n".join(events) + "\n"
     ics_content += "END:VCALENDAR\n"
 

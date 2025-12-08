@@ -166,7 +166,7 @@ export default function DashboardPage() {
             Get help reading and responding to your civil court documents
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-slate-700">
-            Civic Copilot is a self-help tool for people facing civil legal
+            Court Companion is a self-help tool for people facing civil legal
             problems. It can read a court document, highlight important dates,
             suggest a checklist to help you stay organized, and draft basic court documents.
             You stay in control of what to file and when.

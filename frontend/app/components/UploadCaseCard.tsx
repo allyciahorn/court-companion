@@ -144,7 +144,7 @@ export function UploadCaseCard() {
           Upload a court paper
         </h2>
         <p className="mt-1 text-sm text-slate-600">
-          Civic Copilot can help you understand what a civil court paper says,
+          Court Companion can help you understand what a civil court paper says,
           highlight important dates, and suggest plain-language next steps.
           This tool does{" "}
           <span className="font-semibold">not give legal advice</span> and does
@@ -209,7 +209,7 @@ export function UploadCaseCard() {
 
       <div className="pt-3 border-t border-slate-100">
         <p className="text-xs text-slate-500">
-          Civic Copilot does not create an attorney–client relationship and does
+          Court Companion does not create an attorney–client relationship and does
           not store your documents after you close this browser tab. If you can,
           contact an attorney for
           advice about your specific situation.
